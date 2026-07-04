@@ -1,0 +1,51 @@
+name: Bug report
+description: Report a problem with The Threshold Institute
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a problem. Please do not include passwords, OAuth tokens, or private account details.
+  - type: input
+    id: page
+    attributes:
+      label: Page or area
+      description: Where did this happen?
+      placeholder: Login screen, archive, radio kit, cartography, naturalist, mechanics, scoreboard...
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the bug or confusing behavior.
+      placeholder: I clicked..., expected..., but saw...
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the shortest steps that reproduce the issue.
+      placeholder: |
+        1. Go to...
+        2. Click...
+        3. See...
+    validations:
+      required: false
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device
+      placeholder: Chrome on Windows, Safari on iPhone, Firefox on macOS...
+    validations:
+      required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: Extra notes
+      description: Add screenshots, console errors, or timing details if helpful.
+    validations:
+      required: false
